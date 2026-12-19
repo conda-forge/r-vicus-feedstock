@@ -3,7 +3,7 @@
 
 package:
   name: r-vicus
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 0400b5ea8f0d54d71db1a9c1df65c5abefb5607b99247bf7da40d747c6af9bb8
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
